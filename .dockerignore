@@ -1,0 +1,7 @@
+**/target
+.git
+.idea
+.env
+db-mcp-server/assets.yml
+db-mcp-server/config/
+**/*.log

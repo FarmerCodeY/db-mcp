@@ -1,0 +1,10 @@
+standalone:
+  assets:
+    "550e8400-e29b-41d4-a716-446655440000":
+      name: mysql-dev
+      environment: DEV
+      engine: MYSQL
+      host: 127.0.0.1
+      port: 3306
+      username: mcp_check
+      password-env: DB_MCP_PASSWORD_DEV
